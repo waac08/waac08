@@ -71,9 +71,3 @@ A space exploration landing page featuring mission cards and a solar system show
     <img src="https://img.shields.io/badge/Visit%20My%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=waac08&theme=tokyonight&hide_border=true" />
-</p>
