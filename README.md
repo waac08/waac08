@@ -58,11 +58,18 @@ A space exploration landing page featuring mission cards and a solar system show
 
 ---
 
-## 📊 GitHub Statistics
+---
+
+## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=waac08&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=waac08&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=waac08&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/waac08">
+    <img src="https://img.shields.io/badge/Visit%20My%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ## 🔥 Contribution Streak
